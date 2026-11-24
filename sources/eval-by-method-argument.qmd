@@ -1,0 +1,46 @@
+---
+title: "Design argument moved out of eval-by-method"
+---
+
+Copied unedited from eval-by-method (branch continuous-growth, commit 2455b1c, 2026-11-24), following review in eval-by-method#188: the manuscript's Discussion stays focused on analysis of the European Hub data, and the argument about evaluation design moves here (see eval-by-method#174).
+
+## Background: observational methods and the approaches table
+
+From `report/quarto/_background.qmd`, lines 66-79.
+
+Traditional methods from observational research offer varying degrees of formality in controlling which units are compared [@heffner1996pseudoreplication; @mcnamee2005; @kahlert2017]; @tbl-approaches.
+
+  | Threat to validity            | Approach to control      | Example use in forecast evaluation                                                          | Limitation                                                                                             |
+  | ----------------------------- | ------------------------ | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+  | None                          | Unadjusted comparison    | Rank models, or compare summary scores, over all forecasts as submitted                     | Conflates the method used with the difficulty of the targets each model chose to forecast              |
+  | Confounding, selection        | Inclusion criteria       | Exclude forecasts without comparable reporting of probabilistic uncertainty [@sherratt2023] | Loses power; narrows the population the estimate applies to                                            |
+  | Confounding                   | Matching on covariates   | Compare forecasters only on targets both submitted for [@bracher2021]                       | Sparse overlap; the estimate holds only for the matched set                                            |
+  | Confounding                   | Stratification           | Report scores by horizon, location, or epidemic phase [@reich2019; @cramer2022]             | Cells sparse and uneven with several interacting factors; continuous covariates need arbitrary binning |
+  | Differential population sizes | Indirect standardisation | Relative skill against a naive baseline model available for all targets [@bracher2021]      | Interpretable only against the chosen reference, which materially changes rankings [@stapper]          |
+  | Confounding, clustering       | Regression adjustment    | Estimate the partial effect of model structure, adjusting for the covariates of the target  | Specification-dependent; the estimand is not formally defined                                          |
+
+  : Approaches to controlling variation in comparative forecast evaluation, compared with analogous tools of observational study design aiming to address threats to validity of comparison.
+    Rows run from no control at all through to full adjustment.
+    {#tbl-approaches}
+
+## Abstract: formality of evaluation design
+
+From `report/quarto/_abstract.qmd`, lines 15-17.
+
+Our model-based approach sits between informal and fully formal ways of handling bias in observational studies of forecast performance.
+Less formal designs such as stratification suffice with a single target or a structured sample of forecasters, while going further could include propensity weighting or a fully specified causal estimand.
+As infectious disease forecasting grows, we encourage evaluators to match the formality of the design to the question and the data available.
+
+## Discussion: concluding paragraph
+
+From `report/quarto/_discussion.qmd`, final paragraph.
+
+We conclude that the choice of evaluation design is not neutral for interpreting variation in forecast performance.
+As the field of infectious disease forecasting develops, greater investment [@rivers2019] and standardisation [@epiforge2021; @kerr2025] are creating a broader comparable sample of forecast performance.
+This reduces random error when comparing models.
+However, by itself this increase in size cannot account for bias in the sample of either forecasters or forecast targets.
+We consider our model-based approach here a middle ground among formal methods for handling bias.
+Less formality, such as simple stratification, may suffice with minimal confounding among forecast targets (e.g. a single target), or with a more structured sample of forecasters (e.g. quota-based).
+Adding formality to address differential participation could include propensity score methods, to weight each forecast by the probability that its model submitted for that target [@kahlert2017].
+Going further still, a fully specified causal estimand could include describing both forecast-generating and target-generating processes, deriving a minimal sufficient adjustment set [@hernan2020], and identifying unmeasured confounding with quantitative bias analysis [@vanderweele2017].
+Rather than defaulting to any one of these, we encourage evaluators to match the formality of the study design to the intended generality of the hypothesis.

@@ -22,7 +22,7 @@ Companion to [eval-by-method](https://github.com/epiforecasts/eval-by-method), w
 
 | Output | Status | Venue |
 |---|---|---|
-| Theory paper: designs for comparative evaluation | Sketch (`sources/evaluation-design-sketch.qmd`) | TBC: IJF, epidemiology methods journal |
+| Theory paper: designs for comparative evaluation | Sketch (`sources/evaluation-design-sketch.qmd`, `sources/eval-by-method-argument.qmd`) | TBC: IJF, epidemiology methods journal |
 | Workflow paper: rules for forecast evaluation | Notes (`sources/workflows_10-simple-rules.md`) | TBC: possibly PLOS Comput Biol Quick Tips |
 | scoringutils vignette: evaluation workflow | Plan (`sources/workflows_evaluation-vignette-plan.md`) | scoringutils pkgdown site |
 | Course on forecast evaluation | Idea | TBC |
@@ -37,6 +37,7 @@ Companion to [eval-by-method](https://github.com/epiforecasts/eval-by-method), w
 | `ranking-literature-scoping.qmd`, `ranking-literature.bib` | eval-by-method `attic/` |
 | `model-building.qmd` | eval-by-method `attic/`, early cohort framing |
 | `dag-reasoning-sketch.qmd` | eval-by-method branch `paper/dag-reasoning`, `report/quarto/supplement/` |
+| `eval-by-method-argument.qmd` | eval-by-method Background table, Abstract and Discussion conclusion, moved out after review (eval-by-method#188, #174) |
 
 Linked but not copied: eval-by-method `attic/regime-standardised-scores.qmd` (depends on that repository's data) and `attic/future-work.qmd` (Hub-specific extensions).
 
