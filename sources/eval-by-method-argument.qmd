@@ -44,3 +44,48 @@ Less formality, such as simple stratification, may suffice with minimal confound
 Adding formality to address differential participation could include propensity score methods, to weight each forecast by the probability that its model submitted for that target [@kahlert2017].
 Going further still, a fully specified causal estimand could include describing both forecast-generating and target-generating processes, deriving a minimal sufficient adjustment set [@hernan2020], and identifying unmeasured confounding with quantitative bias analysis [@vanderweele2017].
 Rather than defaulting to any one of these, we encourage evaluators to match the formality of the study design to the intended generality of the hypothesis.
+
+## Background: the two processes figure
+
+From `report/quarto/_background.qmd` (main, commit d813958), lines 4-42. Replaced in the manuscript by a causal diagram in Methods (review copy, #188).
+
+We suggest that two separate processes contribute to realised forecast performance: those that contribute to producing a forecast, and those that generate the observed target for prediction (@fig-processes).
+Distinguishing between these separates the room for improvement available to a forecasting method, from the accuracy that can be expected from any forecast in a given infectious disease setting.
+
+```{r}
+#| label: fig-processes
+#| fig-cap: >-
+#|   Key processes generating variation in predictive performance.
+#|   Factors that generate the forecast (e.g. model specification), and factors that generate the target (e.g. epidemic dynamics), each contribute to the realised performance of a specific forecast predicting a specific target.
+#|   As these factors combine, the variation they produce becomes difficult to attribute to either process.
+
+DiagrammeR::grViz('
+digraph processes {
+  graph [rankdir = TB, fontname = "inherit", bgcolor = "white"]
+  node  [shape = box, style = filled, fillcolor = "white",
+         color = "black", fontcolor = "black", fontname = "inherit"]
+  edge  [color = "black"]
+
+  subgraph cluster_FG {
+    label = "Forecast-generating process"; color = "black"; fontcolor = "black"
+    F1 [label = "Model specification"]
+    F2 [label = "Model implementation"]
+    F3 [label = "Forecaster participation"]
+  }
+  subgraph cluster_TG {
+    label = "Target-generating process"; color = "black"; fontcolor = "black"
+    T1 [label = "Epidemic dynamics"]
+    T2 [label = "Target observation"]
+    T3 [label = "Target specification"]
+  }
+  F [label = "Prediction"]
+  T [label = "Target"]
+  P [label = "Forecast performance"]
+
+  F1 -> F; F2 -> F; F3 -> F
+  F -> P
+  T1 -> T; T2 -> T; T3 -> T
+  T -> P
+}
+')
+```
