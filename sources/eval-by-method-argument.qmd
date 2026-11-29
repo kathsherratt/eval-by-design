@@ -89,3 +89,15 @@ digraph processes {
 }
 ')
 ```
+
+## Discussion: human involvement in forecasting
+
+From `report/quarto/_discussion.qmd` (branch discussion-structure, commit 6218570), the paragraph under Further work. Dropped from the manuscript in the review copy (#188: argued from unadjusted results).
+
+Clarifying how performance relates to the scale and scope of human involvement in model development, implementation, or validation deserves specific focus.
+Generally stronger performance has been linked to forecasters' experience and capacity to anticipate underlying data-generating processes, such as changing surveillance, behaviour, or pathogen characteristics [@mcgowan2019; @clapham2021; @bracher2022].
+In this study, we also noted strong unadjusted differences in models using greater levels of human involvement, whether this was encoded qualitatively (human judgement forecasters)[@bosse2024], or quantitatively (agent-based models)[@wolffram2023].
+However, these contributed 6/48 forecasting models and under 5% of predictions.
+With so few models, an estimate for one of these structures is close to a statement about the individual models it contains, even with a model-specific effect in the fit.
+Our framework used penalised terms, shrinking such sparsely informed cells towards the null, so the wide intervals here plausibly reflect uncertainty from few independent models, not necessarily greater true variability in performance.
+Hubs could deliberately recruit and record forecasters' use of judgement, which would also inform forecasting with human-in-the-loop large language models.
