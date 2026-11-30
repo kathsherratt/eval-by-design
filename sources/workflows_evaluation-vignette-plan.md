@@ -71,6 +71,8 @@ The two questions, the starting points table and the flow diagram.
 +------------------------------------------------------------------------+-------------------------+----------------------------+---------------------------------------------------+
 | Use data vintages available in real time, not truncated final data     | Build into the pipeline | Check what forecasters had | None                                              |
 +------------------------------------------------------------------------+-------------------------+----------------------------+---------------------------------------------------+
+| Choose the truth vintage to score against (first report or final)      | Same                    | Same                       | None                                              |
++------------------------------------------------------------------------+-------------------------+----------------------------+---------------------------------------------------+
 | Hold out an evaluation period not used in development                  | Essential               | Usually given              | None                                              |
 +------------------------------------------------------------------------+-------------------------+----------------------------+---------------------------------------------------+
 | Pre-specify strata and why they might matter                           | Same                    | Same                       | None                                              |
@@ -131,6 +133,11 @@ The two questions, the starting points table and the flow diagram.
 2.  One vignette, or a short overview vignette plus one article per starting point?
 3.  Placement on the pkgdown site (scoringutils [#1159](https://github.com/epiforecasts/scoringutils/issues/1159) proposes grouping articles).
 4.  Which signposted features, if any, should become scoringutils issues (counts in summaries, bootstrap intervals, temporal coherence)?
+5.  Which truth to score against: the value first reported, or the final revised value?
+    Both keep the scoring rule proper, since every forecast meets the same truth chosen without reference to it.
+    They answer different questions: first report rewards predicting the data as a decision maker saw it that week, including backlogs; final rewards predicting the eventual count.
+    Bias enters when revisions are larger for some targets and forecasters differ in which targets they chose or whether they model the reporting process.
+    Recommend stating which, and reporting the other as a sensitivity analysis. eval-by-method tests this (final as primary, first report as sensitivity; reviewer point #121).
 
 ## References and links
 

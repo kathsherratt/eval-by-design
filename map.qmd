@@ -10,7 +10,7 @@ Sources are in `sources/` unless marked eval-by-method.
 | Design axis: who chose the forecast set | vignette plan, Framing; 10 rules, starting points; sketch §1 | core | core | core | 1 |
 | Aim axis: describe, compare, explain | vignette plan, Framing; 10 rules, depth | brief | core | core | 1 |
 | Two processes: forecast- and target-generating | eval-by-method `_background.qmd`, Figure 1; sketch §1 | core | brief | brief | 1 |
-| Before scoring: target, vintages, holdout, strata, baseline | 10 rules; vignette plan §1 | | core | core | 2 |
+| Before scoring: target, vintages, holdout, strata, baseline | 10 rules; vignette plan §1 and open question 5; eval-by-method first-report scoring | | core | core | 2 |
 | Scoring: proper scores, calibration, metrics, scale | 10 rules; vignette plan §2 | | core | core | 2 |
 | Summarising: overall, by stratum, with counts | 10 rules; vignette plan §3 | | core | core | 3 |
 | Ladder of designs | sketch §2; vignette plan §4-5 | core | cite | brief | 4 |
