@@ -5,3 +5,6 @@
 _site/
 *_files/
 *_cache/
+
+# Local-only notes, never committed
+/attic/local/
