@@ -1,13 +1,42 @@
-# eval-by-design
+## Designing forecast evaluation
 
-Forecast evaluation as study design.
+### background
 
-Evaluating forecasts means choosing a design, whether or not the evaluator states it.
-Who chose which models forecast which targets (the evaluator, or the forecasters) decides whether an evaluation is experimental or observational.
-The aim (describe, compare, explain) decides how much of that design has to be made explicit.
+Predictive accuracy is a compelling source of evidence for learning about the performance of different forecasting techniques, as well as the dynamics of an empirical system.
+Gathering such evidence seems simple: compare a modelled prediction to an empirical observation.
+Three angles can make this more complicated than it appears;
+
+- Comparing among empirical observations. (When is it fair to compare data-generating processes which are more or less inherently predictable?)
+- Comparing among forecasting techniques. (What is a fair baseline from which it becomes clear one technique is more or less performant?)
+- Choosing among evaluation methods. (What is a fair metric to summarise across prediction-observation pairs?)
+
+Ignoring these angles risks invalidating our conclusions about what to expect from forecast performance. Instead, studying forecast performance can adopt from traditional study design, experimental or observational, to draw valid descriptions and explanations for forecast performance. 
+
 This repository collects notes, sketches and outputs that develop this idea.
 
-Companion to [eval-by-method](https://github.com/epiforecasts/eval-by-method), which applies part of the framework to the European COVID-19 Forecast Hub.
+### collaboration
+
+All welcome to collaborate:
+
+- Codebase set up described below
+- [Discussions]() for collaboration (LLM-led interaction to be avoided without explicit invitation)
+- [Issues]() for code implementation (LLM-led interaction expected with explicit commit-line authorship)
+
+As this is largely intended to be a thought provoking challenge to current practice, LLM use is primarily expected for code implementation and secondarily in review or clean up of authored prose text.
+
+### planning
+
+#### Early 2027
+
+- Specify aim and scope
+- Draft the key arguments and narrative
+- Create an analysis plan for simulated/empirical data
+- Plan target venue for initial outputs
+
+
+---
+
+Following text maintained by LLM.
 
 ## Layout
 
@@ -22,12 +51,13 @@ Companion to [eval-by-method](https://github.com/epiforecasts/eval-by-method), w
 
 | Output | Status | Venue |
 |---|---|---|
-| Theory paper: designs for comparative evaluation | Sketch (`sources/evaluation-design-sketch.qmd`, `sources/eval-by-method-argument.qmd`) | TBC: IJF, epidemiology methods journal |
-| Workflow paper: rules for forecast evaluation | Notes (`sources/workflows_10-simple-rules.md`) | TBC: possibly PLOS Comput Biol Quick Tips |
+| Theory paper: designs for comparative evaluation | Sketch (`sources/evaluation-design-sketch.qmd`, `sources/eval-by-method-argument.qmd`) | TBC |
+| Workflow paper: rules for forecast evaluation | Notes (`sources/workflows_10-simple-rules.md`) | TBC |
 | scoringutils vignette: evaluation workflow | Plan (`sources/workflows_evaluation-vignette-plan.md`) | scoringutils pkgdown site |
-| Course on forecast evaluation | Idea | TBC |
 
 ## Sources
+
+Companion to [eval-by-method](https://github.com/epiforecasts/eval-by-method), which applies part of the framework to the European COVID-19 Forecast Hub.
 
 | File | Origin |
 |---|---|
